@@ -1,0 +1,8 @@
+{
+  "extName": {
+    "message": "link-scrub 干净链接"
+  },
+  "extDesc": {
+    "message": "复制链接前去掉 utm、fbclid 等追踪参数，解开跳转包装链接。全部在本地处理。"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "link-scrub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "复制链接前去掉追踪参数的浏览器扩展",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "test:browser": "node scripts/browser-check.mjs"
+  }
+}

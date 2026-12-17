@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+  <title>link-scrub</title>
+</head>
+<body class="popup">
+  <header>
+    <h1>link-scrub</h1>
+    <a href="#" id="open-options">设置</a>
+  </header>
+
+  <label for="input">链接</label>
+  <textarea id="input" rows="3" spellcheck="false" placeholder="当前标签页链接，也可以粘贴任意链接"></textarea>
+
+  <label for="output">干净链接</label>
+  <textarea id="output" rows="3" spellcheck="false" readonly></textarea>
+
+  <div class="row">
+    <button id="copy" class="primary">复制干净链接</button>
+    <button id="use-tab">读取当前页</button>
+    <span id="status" role="status"></span>
+  </div>
+
+  <section id="detail" hidden>
+    <div id="unwrapped-box" hidden>
+      <h2>解开跳转</h2>
+      <ul id="unwrapped"></ul>
+    </div>
+    <h2>移除的内容 <span id="removed-count"></span></h2>
+    <ul id="removed"></ul>
+  </section>
+
+  <script src="clean.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
